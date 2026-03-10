@@ -1,38 +1,52 @@
 # 基于网络爬虫的热门图书推荐系统
 
 #### 介绍
-Springboot基于网络爬虫的热门图书推荐系统，采用协同过滤算法-ECharts可视化-Springboot-Vue，以及爬虫实现前后端图书推荐系统
+Springboot基于网络爬虫的热门图书推荐系统，采用协同过滤算法-ECharts可视化-Springboot-Vue，以及爬虫实现前后端图书推荐系统，本项目采用“Python（Scrapy爬虫）+ Java（SpringBoot后端）+ JavaScript（Vue前端）+ MySQL（数据存储）”的多语言、分布式技术架构。
 
 
-#### 软件架构
-软件架构说明
+## 01开发环境
+
+1.1  Java技术
+
+1.2  Springboot框架
+
+1.3  MySQL数据库
+
+1.4  B/S 结构
+
+1.5  Vue.js 技术
+
+1.6  协同过滤算法
+
+1.7  ECharts可视化图表
+
+1.8  爬虫（当当网）
 
 
-#### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 02系统功能模块
 
-#### 使用说明
+亮点（爬虫（当当网）、协同过滤算法推荐、Echarts可视化图表）
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+  具体运用基于用户的协同过滤方法，借助解析用户收藏行为数据，辨别出和目标用户有着相似兴趣偏好的用户群体，再依照这些相似用户的浏览历史记录为目标用户生成个性化的推荐列表。              
 
-#### 参与贡献
+    协同过滤算法的核心机制是依靠量化用户之间的相似性程度达成个性化推荐，在这个过程中，余弦相似度作为经典的相似性度量办法，在该领域得到了广泛运用。
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+## 03功能展示
+![输入图片说明](01.png)
+![输入图片说明](02.png)
+![输入图片说明](02-1.png)
+![输入图片说明](03.png)
+![输入图片说明](03-1.png)
+![输入图片说明](04.png)
+![输入图片说明](05.png)
+![输入图片说明](06.png)
 
+后台管理系统
 
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+![输入图片说明](09.png)
+![输入图片说明](09-1.png)
+![输入图片说明](010.png)
+![输入图片说明](011.png)
+![输入图片说明](011-1.png)
+![输入图片说明](012.png)
